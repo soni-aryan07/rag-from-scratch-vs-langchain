@@ -57,7 +57,7 @@ By default `app.py` uses the from scratch pipeline (`pro_rag`). Swap the import 
 
 **3. Run the evaluation dashboard:**
 ```bash
-uv run evaluation/evaluator.py
+uv run evaluator.py
 ```
 This opens a Gradio dashboard with two tabs, Retrieval Evaluation (MRR, nDCG, keyword coverage) and Answer Evaluation (accuracy, completeness, relevance), each broken down by question category.
 
