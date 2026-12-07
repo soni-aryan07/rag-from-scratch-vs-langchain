@@ -34,7 +34,7 @@ This is the more interesting finding than "framework X beats framework Y": bette
 This project uses [uv](https://docs.astral.sh/uv/) for dependency management.
 
 ```bash
-git clone https://github.com/<your-username>/rag-from-scratch-vs-langchain.git
+git clone https://github.com/<soni-aryan07>/rag-from-scratch-vs-langchain.git
 cd rag-from-scratch-vs-langchain
 uv sync
 cp .env.example .env   # add your OPENAI_API_KEY and any other required keys
@@ -70,6 +70,10 @@ This opens a Gradio dashboard with two tabs, Retrieval Evaluation (MRR, nDCG, ke
 ## Tech Stack
 
 Python, OpenAI (`text-embedding-3-large`), Chroma, LangChain (`langchain-chroma`, `langchain-openai`, `langchain-text-splitters`, `langchain-community`), LiteLLM, Pydantic, Gradio, Pandas, uv
+
+## Credits
+
+Pipeline design and evaluation metrics (MRR, nDCG) based on Ed Donner's LLM Engineering course. The knowledge base, test set, comparison and findings are my own.
 
 ## License
 
